@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1762008581 source:c:\new folder\check\aqualang.c
+	"aqualang.h"
+
+1762008581 c:\new folder\check\aqualang.h
+
+1762008581 source:c:\new folder\check\main.c
+	<stdio.h>
+	"aqualang.h"
+
